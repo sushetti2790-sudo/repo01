@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -9,27 +10,36 @@
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
     <div class="background-blobs">
         <div class="blob blob-1"></div>
         <div class="blob blob-2"></div>
         <div class="blob blob-3"></div>
     </div>
-    
+
     <div class="container">
         <header>
-            <h1>Addition</h1>
+            <h1>Calculator</h1>
             <p>Enter two numbers below</p>
         </header>
 
         <main class="calculator-card">
             <div class="input-group">
+                <label for="operation-select">Operation</label>
+                <select id="operation-select">
+                    <option value="add">Addition (+)</option>
+                    <option value="subtract">Subtraction (-)</option>
+                </select>
+            </div>
+
+            <div class="input-group">
                 <label for="num1">First Number</label>
                 <input type="number" id="num1" placeholder="0" autocomplete="off">
             </div>
 
-            <div class="icon-plus">
-                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="5" x2="12" y2="19"></line><line x1="5" y1="12" x2="19" y2="12"></line></svg>
+            <div class="operator-display" id="operator-display">
+                +
             </div>
 
             <div class="input-group">
@@ -51,4 +61,5 @@
 
     <script src="script.js"></script>
 </body>
+
 </html>
